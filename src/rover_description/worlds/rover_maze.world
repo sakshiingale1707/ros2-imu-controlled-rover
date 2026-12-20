@@ -1,0 +1,241 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <world name="rover_obstacle_course">
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <physics type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+
+    <scene>
+      <ambient>0.45 0.45 0.45 1</ambient>
+      <background>0.12 0.15 0.19 1</background>
+      <shadows>true</shadows>
+    </scene>
+
+    <model name="north_boundary">
+      <static>true</static>
+      <pose>0 6 0.4 0 0 0</pose>
+      <link name="north_boundary_link">
+        
+        <collision name="north_boundary_collision">
+          <geometry>
+            <box><size>16 0.15 0.8</size></box>
+          </geometry>
+        </collision>
+        
+        <visual name="north_boundary_visual">
+          <geometry>
+            <box><size>16 0.15 0.8</size></box>
+          </geometry>
+          <material>
+            <ambient>0.45 0.48 0.52 1</ambient>
+            <diffuse>0.45 0.48 0.52 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+    <model name="south_boundary">
+      <static>true</static>
+      <pose>0 -6 0.4 0 0 0</pose>
+      <link name="south_boundary_link">
+        
+        <collision name="south_boundary_collision">
+          <geometry>
+            <box><size>16 0.15 0.8</size></box>
+          </geometry>
+        </collision>
+        
+        <visual name="south_boundary_visual">
+          <geometry>
+            <box><size>16 0.15 0.8</size></box>
+          </geometry>
+          <material>
+            <ambient>0.45 0.48 0.52 1</ambient>
+            <diffuse>0.45 0.48 0.52 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+    <model name="west_boundary">
+      <static>true</static>
+      <pose>-8 0 0.4 0 0 0</pose>
+      <link name="west_boundary_link">
+        
+        <collision name="west_boundary_collision">
+          <geometry>
+            <box><size>0.15 12 0.8</size></box>
+          </geometry>
+        </collision>
+        
+        <visual name="west_boundary_visual">
+          <geometry>
+            <box><size>0.15 12 0.8</size></box>
+          </geometry>
+          <material>
+            <ambient>0.45 0.48 0.52 1</ambient>
+            <diffuse>0.45 0.48 0.52 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+    <model name="east_boundary">
+      <static>true</static>
+      <pose>8 0 0.4 0 0 0</pose>
+      <link name="east_boundary_link">
+        
+        <collision name="east_boundary_collision">
+          <geometry>
+            <box><size>0.15 12 0.8</size></box>
+          </geometry>
+        </collision>
+        
+        <visual name="east_boundary_visual">
+          <geometry>
+            <box><size>0.15 12 0.8</size></box>
+          </geometry>
+          <material>
+            <ambient>0.45 0.48 0.52 1</ambient>
+            <diffuse>0.45 0.48 0.52 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+    <model name="obstacle_1">
+      <static>true</static>
+      <pose>-2.5 -1.5 0.3 0 0 0</pose>
+      <link name="obstacle_1_link">
+        
+        <collision name="obstacle_1_collision">
+          <geometry>
+            <box><size>1.0 1.0 0.6</size></box>
+          </geometry>
+        </collision>
+        
+        <visual name="obstacle_1_visual">
+          <geometry>
+            <box><size>1.0 1.0 0.6</size></box>
+          </geometry>
+          <material>
+            <ambient>0.85 0.25 0.20 1</ambient>
+            <diffuse>0.85 0.25 0.20 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+    <model name="obstacle_2">
+      <static>true</static>
+      <pose>0.5 1.0 0.4 0 0 0</pose>
+      <link name="obstacle_2_link">
+        
+        <collision name="obstacle_2_collision">
+          <geometry>
+            <box><size>1.2 1.2 0.8</size></box>
+          </geometry>
+        </collision>
+        
+        <visual name="obstacle_2_visual">
+          <geometry>
+            <box><size>1.2 1.2 0.8</size></box>
+          </geometry>
+          <material>
+            <ambient>0.95 0.60 0.10 1</ambient>
+            <diffuse>0.95 0.60 0.10 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+    <model name="obstacle_3">
+      <static>true</static>
+      <pose>3.0 -1.5 0.3 0 0 0</pose>
+      <link name="obstacle_3_link">
+        
+        <collision name="obstacle_3_collision">
+          <geometry>
+            <box><size>1.5 0.8 0.6</size></box>
+          </geometry>
+        </collision>
+        
+        <visual name="obstacle_3_visual">
+          <geometry>
+            <box><size>1.5 0.8 0.6</size></box>
+          </geometry>
+          <material>
+            <ambient>0.20 0.45 0.85 1</ambient>
+            <diffuse>0.20 0.45 0.85 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+    <model name="obstacle_4">
+      <static>true</static>
+      <pose>3.5 3.0 0.4 0 0 0</pose>
+      <link name="obstacle_4_link">
+        
+        <collision name="obstacle_4_collision">
+          <geometry>
+            <box><size>0.8 1.5 0.8</size></box>
+          </geometry>
+        </collision>
+        
+        <visual name="obstacle_4_visual">
+          <geometry>
+            <box><size>0.8 1.5 0.8</size></box>
+          </geometry>
+          <material>
+            <ambient>0.20 0.70 0.35 1</ambient>
+            <diffuse>0.20 0.70 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+    <model name="start_marker">
+      <static>true</static>
+      <pose>-6.5 -4.5 0.02 0 0 0</pose>
+      <link name="start_marker_link">
+        <visual name="start_marker_visual">
+          <geometry>
+            <box><size>0.8 0.8 0.04</size></box>
+          </geometry>
+          <material>
+            <ambient>0.1 0.8 0.2 1</ambient>
+            <diffuse>0.1 0.8 0.2 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+    <model name="goal_marker">
+      <static>true</static>
+      <pose>6.5 4.5 0.02 0 0 0</pose>
+      <link name="goal_marker_link">
+        <visual name="goal_marker_visual">
+          <geometry>
+            <box><size>0.8 0.8 0.04</size></box>
+          </geometry>
+          <material>
+            <ambient>0.1 0.3 1.0 1</ambient>
+            <diffuse>0.1 0.3 1.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+  </world>
+</sdf>
