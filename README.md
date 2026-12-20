@@ -4,11 +4,14 @@ A four-wheel rover project integrating an Arduino-based MPU6050 IMU controller w
 
 ## Demo
 
-### Hardware Demonstration
+### Rover Demonstration 1
 
-![Arduino Controller Demo](media/arduino-controller-demo.gif)
+![Rover Demonstration 1](media/rover-demo-1.gif)
 
-[▶ Watch the Full Demonstration Video](media/arduino-controller-demo.mp4)
+### Rover Demonstration 2
+
+![Rover Demonstration 2](media/rover-demo-2.gif)
+
 
 ## Project Overview
 
